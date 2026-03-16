@@ -1,0 +1,9 @@
+Date,Sensor_ID,Location,Temperature_C,Status
+2026-03-01,s1,New York,2.5,Normal
+2026-03-02,s1,New York,2.6,Normal
+2026-03-03,s1,New York,-10.5,Anomaly Alert
+2026-03-04,s1,New York,2.4,Normal
+2026-03-01,s2,Chicago,2.7,Normal
+2026-03-02,s2,Chicago,2.5,Normal
+2026-03-03,s2,Chicago,15.0,Anomaly Alert
+2026-03-04,s2,Chicago,2.6,Normal
